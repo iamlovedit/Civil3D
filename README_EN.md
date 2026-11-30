@@ -17,6 +17,15 @@ Save all parts for the exact same release and language to one folder, then run t
 
 Verification (2026-11-30): public direct links returned a binary content type or a file size from an Autodesk domain. Full downloads, signatures, and installation were not tested. Incomplete sets are not listed as full installers.
 
+## Installer availability: 2016–2027
+
+- **2026 and 2027**: All English parts returned file responses; see the release sections below.
+- **2024 and 2025**: Prefer [Autodesk Account](https://manage.autodesk.com/products). Of the historical links, only part 2 for 2025 returned a file response; the 2024 set remains unverified.
+- **2022 and 2023**: [Check download eligibility with Autodesk Assistant](https://www.autodesk.com/support/download-install/individuals/configure/download-older-versions); access depends on your account entitlement.
+- **2016–2021**: Historical URLs identified, but these releases are outside the current three-/five-year download guidance.
+
+[Autodesk's Civil 3D eligibility table](https://www.autodesk.com/support/account/manage/versions/previous-versions) currently lists 2024–2027. Access to an archive URL does not grant activation rights.
+
 ## Civil 3D 2027
 
 ### Full installer
@@ -109,7 +118,7 @@ English / Windows 64-bit, two parts:
 
 No complete public installer set verified. Use [Autodesk Account](https://manage.autodesk.com/products).
 
-Part 2 only; cannot be installed by itself: [CIV3D_2025_English_Win_64bit_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/CIV3D/3D456298-946E-369A-852A-56ADD40547D0/SFX/CIV3D_2025_English_Win_64bit_db_002_002.7z) · [Autodesk Community](https://forums.autodesk.com/t5/technology-administrator-forum/2025-product-download-links/m-p/12686042)
+Only part 2 returned a file response. See the archive below for the unverified part 1 URL. Part 2 cannot be installed on its own: [CIV3D_2025_English_Win_64bit_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/CIV3D/3D456298-946E-369A-852A-56ADD40547D0/SFX/CIV3D_2025_English_Win_64bit_db_002_002.7z) · [Autodesk Community](https://forums.autodesk.com/t5/technology-administrator-forum/2025-product-download-links/m-p/12686042)
 
 ### Updates
 
@@ -132,6 +141,27 @@ No complete public installer set verified. Use [Autodesk Account](https://manage
 ### Country kits
 
 [China: Autodesk download page](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/6Wm8HUgfVfDvIFMdaXnz1g.html)
+
+## Historical installer URLs (download not verified)
+
+English, Windows 64-bit. Every part number is listed, but this does not mean the files are currently downloadable. Do not treat these entries as verified installers or mix parts across releases or languages.
+
+| Release | Parts | Historical Autodesk URLs |
+| --- | ---: | --- |
+| 2025 | 2 | [Part 1](https://trial2.autodesk.com/NetSWDLD/ODIS/prd/2025/CIV3D/3D456298-946E-369A-852A-56ADD40547D0/SFX/CIV3D_2025_English_Win_64bit_db_001_002.exe) · [Part 2](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/CIV3D/3D456298-946E-369A-852A-56ADD40547D0/SFX/CIV3D_2025_English_Win_64bit_db_002_002.7z) |
+| 2024 | 3 | [Part 1](https://efulfillment.autodesk.com/NetSWDLD/2024/CIV3D/3B06A92C-EE4A-3D14-88CF-052164D19B8C/SFX/Autodesk_Civil_3D_2024_English_Win_64bit_dlm_001_003.sfx.exe) · [Part 2](https://efulfillment.autodesk.com/NetSWDLD/2024/CIV3D/3B06A92C-EE4A-3D14-88CF-052164D19B8C/SFX/Autodesk_Civil_3D_2024_English_Win_64bit_dlm_002_003.sfx.exe) · [Part 3](https://efulfillment.autodesk.com/NetSWDLD/2024/CIV3D/3B06A92C-EE4A-3D14-88CF-052164D19B8C/SFX/Autodesk_Civil_3D_2024_English_Win_64bit_dlm_003_003.sfx.exe) |
+| 2023 | 2 | [Part 1](https://dds.autodesk.com/NetSWDLD/2023/CIV3D/AD211D5C-0BFF-3956-8998-C5C1F8FB5884/SFX/Autodesk_Civil_3D_2023_English_Win_64bit_dlm_001_002.sfx.exe) · [Part 2](https://dds.autodesk.com/NetSWDLD/2023/CIV3D/AD211D5C-0BFF-3956-8998-C5C1F8FB5884/SFX/Autodesk_Civil_3D_2023_English_Win_64bit_dlm_002_002.sfx.exe) |
+| 2022 | 2 | [Part 1](https://dds.autodesk.com/NetSWDLD/2022/CIV3D/10D9CD4B-857C-31F4-9BDD-281EA33D53A7/SFX/Autodesk_Civil_3D_2022_English_Win_64bit_dlm_001_002.sfx.exe) · [Part 2](https://dds.autodesk.com/NetSWDLD/2022/CIV3D/10D9CD4B-857C-31F4-9BDD-281EA33D53A7/SFX/Autodesk_Civil_3D_2022_English_Win_64bit_dlm_002_002.sfx.exe) |
+| 2021 | 3 | [Part 1](https://dds.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_001_003.sfx.exe) · [Part 2](https://dds.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_002_003.sfx.exe) · [Part 3](https://dds.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_003_003.sfx.exe) |
+| 2020 | 2 | [Part 1](https://dds.autodesk.com/NetSWDLD/2020/CIV3D/05CC55D9-39BD-4E72-988B-D9303B20AB80/SFX/Autodesk_Civil_3D_2020_English_Win_64bit_dlm_001_002.sfx.exe) · [Part 2](https://dds.autodesk.com/NetSWDLD/2020/CIV3D/05CC55D9-39BD-4E72-988B-D9303B20AB80/SFX/Autodesk_Civil_3D_2020_English_Win_64bit_dlm_002_002.sfx.exe) |
+| 2019 | 2 | [Part 1](https://dds.autodesk.com/NetSWDLD/2019/CIV3D/D6AF6368-9138-431C-8E7B-74B43EC53FFB/SFX/Autodesk_Civil3D_2019_English_Win_64bit_dlm_001_002.sfx.exe) · [Part 2](https://dds.autodesk.com/NetSWDLD/2019/CIV3D/D6AF6368-9138-431C-8E7B-74B43EC53FFB/SFX/Autodesk_Civil3D_2019_English_Win_64bit_dlm_002_002.sfx.exe) |
+| 2018 | 3 | [Part 1](https://dds.autodesk.com/NET18SWDLD/2018/CIV3D/8AAF1207-A973-4C1C-B5CA-FBDD4376B770/SFX/AutoCAD_Civil3D_2018_English_Win_64bit_dlm_001_003.sfx.exe) · [Part 2](https://dds.autodesk.com/NET18SWDLD/2018/CIV3D/8AAF1207-A973-4C1C-B5CA-FBDD4376B770/SFX/AutoCAD_Civil3D_2018_English_Win_64bit_dlm_002_003.sfx.exe) · [Part 3](https://dds.autodesk.com/NET18SWDLD/2018/CIV3D/8AAF1207-A973-4C1C-B5CA-FBDD4376B770/SFX/AutoCAD_Civil3D_2018_English_Win_64bit_dlm_003_003.sfx.exe) |
+| 2017 | 3 | [Part 1](https://dds.autodesk.com/NET17SWDLD/2017/CIV3D/DLM/AutoCAD_Civil3D_2017_English_Win_64bit_dlm_001_003.sfx.exe) · [Part 2](https://dds.autodesk.com/NET17SWDLD/2017/CIV3D/DLM/AutoCAD_Civil3D_2017_English_Win_64bit_dlm_002_003.sfx.exe) · [Part 3](https://dds.autodesk.com/NET17SWDLD/2017/CIV3D/DLM/AutoCAD_Civil3D_2017_English_Win_64bit_dlm_003_003.sfx.exe) |
+| 2016 | 3 | [Part 1](https://dds.autodesk.com/NET16SWDLD/2016/CIV3D/DLM/Autodesk_AutoCAD_Civil_3D_2016_English_Win_64bit_DLM_001_003.sfx.exe) · [Part 2](https://dds.autodesk.com/NET16SWDLD/2016/CIV3D/DLM/Autodesk_AutoCAD_Civil_3D_2016_English_Win_64bit_DLM_002_003.sfx.exe) · [Part 3](https://dds.autodesk.com/NET16SWDLD/2016/CIV3D/DLM/Autodesk_AutoCAD_Civil_3D_2016_English_Win_64bit_DLM_003_003.sfx.exe) |
+
+[2024 package reference (Autodesk Community)](https://forums.autodesk.com/t5/installation-licensing-forum/2024-product-download-links/m-p/11887739) · [2025 package reference (Autodesk Community)](https://forums.autodesk.com/t5/installation-licensing-forum/2025-product-download-links/m-p/12663650)
+
+For region-specific standards and templates, use [Autodesk's Country Kits index](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/79qe86x7d7FDpIMrC6SliF.html) or the [China Country Kit download page](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/6Wm8HUgfVfDvIFMdaXnz1g.html). These are not base installers.
 
 ## Contributing
 
