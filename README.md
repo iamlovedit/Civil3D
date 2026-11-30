@@ -15,14 +15,14 @@
 
 分卷安装包请把同一版本、同一语言的所有分卷下载到同一目录，然后运行第 1 卷 `.exe`。补丁和 Country Kit 不是主程序，需要先安装相同年份的 Civil 3D。语言在 Autodesk Account 的产品详情页选择；Country Kit 不会替换主程序语言。激活需要有效的授权。
 
-核验口径（2026-11-30）：公开直链仅指 Autodesk 域名返回了二进制内容类型或文件大小的链接。未完整下载、未校验签名或实装。未配齐分卷的条目不列为完整安装包。
+核验口径（2026-11-30）：公开直链仅指 Autodesk 域名返回了二进制内容类型或文件大小的链接。未完整下载、未校验签名或实装。历史版本的授权与支持范围请以 Autodesk 为准。
 
 ## 2016–2027 安装包速查
 
-- **2026、2027**：英文全部分卷有文件响应，见对应章节。
-- **2024、2025**：优先使用 [Autodesk Account](https://manage.autodesk.com/products)。历史直链中，2025 仅第 2 卷有文件响应；2024 的整套分卷尚未核实。
-- **2022、2023**：可在 [Autodesk Assistant 查询下载资格](https://www.autodesk.com/support/download-install/individuals/configure/download-older-versions)，是否提供取决于账号授权。
-- **2016–2021**：已找到历史地址，但不在目前的 3 年／5 年下载指引范围内。
+- **2016–2027**：Windows 64 位英文安装包共 12 个版本、29 个分卷，所有分卷链接均观测到二进制内容类型或文件大小，尚未完整下载、校验签名或实装。2026–2027 见各版本章节，2016–2025 见下方历史分卷表。
+- **2024–2027**：账号有权限时，可在 [Autodesk Account](https://manage.autodesk.com/products) 选择 Civil 3D、年份及语言，再选择 [直接下载](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/How-to-get-a-direct-download-link-rather-than-web-install-file-for-Autodesk-software.html)。
+- **2022、2023**：可在 [Autodesk Assistant 查询下载资格](https://www.autodesk.com/support/download-install/individuals/configure/download-older-versions)，以账号权限为准。
+- **2016–2021**：历史分卷不在 Autodesk 现行的 3 年／5 年下载指引范围内。
 
 [Autodesk 的 Civil 3D 版本资格表](https://www.autodesk.com/support/account/manage/versions/previous-versions)目前列出 2024–2027。历史地址可访问也不代表有激活权限。
 
@@ -116,9 +116,7 @@
 
 ### 完整安装包
 
-尚未核实公开完整安装包，使用 [Autodesk Account](https://manage.autodesk.com/products)。
-
-仅核实第 2 卷有文件响应；第 1 卷的历史地址见下表。第 2 卷不可单独安装： [CIV3D_2025_English_Win_64bit_db_002_002.7z](https://efulfillment.autodesk.com/NetSWDLD/ODIS/prd/2025/CIV3D/3D456298-946E-369A-852A-56ADD40547D0/SFX/CIV3D_2025_English_Win_64bit_db_002_002.7z) · [Autodesk 社区](https://forums.autodesk.com/t5/technology-administrator-forum/2025-product-download-links/m-p/12686042)
+Windows 64 位英文版的两卷地址均有文件信息，见下方分卷表。第 1 卷是自解压器。[Autodesk 说明](https://www.autodesk.com/support/technical/article/caas/sfdcarticles/sfdcarticles/How-to-get-a-direct-download-link-rather-than-web-install-file-for-Autodesk-software.html)也支持用 7-Zip 手动解压第 2 卷；此处未实际解压或安装。
 
 ### 补丁
 
@@ -132,7 +130,7 @@
 
 ### 完整安装包
 
-尚未核实公开完整安装包，使用 [Autodesk Account](https://manage.autodesk.com/products)。
+Windows 64 位英文版的三卷地址均有文件信息，见下方分卷表。
 
 ### 补丁
 
@@ -142,9 +140,9 @@
 
 [中国：Autodesk 下载页](https://www.autodesk.com/support/technical/article/caas/tsarticles/ts/6Wm8HUgfVfDvIFMdaXnz1g.html)
 
-## 历史安装包地址（未核实可下载）
+## 2016–2025 历史安装包分卷
 
-Windows 64 位英文版。分卷编号齐全只表示找到了各卷地址，不代表目前能下载。下表不应视为可用安装包，也不要混用不同年份或语言的分卷。
+Windows 64 位英文版。下表各分卷均观测到二进制内容类型或文件大小（2026-11-30）。这不等于验证了完整文件、数字签名、解压或安装。请勿混用不同年份或语言的分卷。
 
 | 版本 | 分卷数 | Autodesk 历史地址 |
 | --- | ---: | --- |
@@ -152,7 +150,7 @@ Windows 64 位英文版。分卷编号齐全只表示找到了各卷地址，不
 | 2024 | 3 | [第 1 卷](https://efulfillment.autodesk.com/NetSWDLD/2024/CIV3D/3B06A92C-EE4A-3D14-88CF-052164D19B8C/SFX/Autodesk_Civil_3D_2024_English_Win_64bit_dlm_001_003.sfx.exe) · [第 2 卷](https://efulfillment.autodesk.com/NetSWDLD/2024/CIV3D/3B06A92C-EE4A-3D14-88CF-052164D19B8C/SFX/Autodesk_Civil_3D_2024_English_Win_64bit_dlm_002_003.sfx.exe) · [第 3 卷](https://efulfillment.autodesk.com/NetSWDLD/2024/CIV3D/3B06A92C-EE4A-3D14-88CF-052164D19B8C/SFX/Autodesk_Civil_3D_2024_English_Win_64bit_dlm_003_003.sfx.exe) |
 | 2023 | 2 | [第 1 卷](https://dds.autodesk.com/NetSWDLD/2023/CIV3D/AD211D5C-0BFF-3956-8998-C5C1F8FB5884/SFX/Autodesk_Civil_3D_2023_English_Win_64bit_dlm_001_002.sfx.exe) · [第 2 卷](https://dds.autodesk.com/NetSWDLD/2023/CIV3D/AD211D5C-0BFF-3956-8998-C5C1F8FB5884/SFX/Autodesk_Civil_3D_2023_English_Win_64bit_dlm_002_002.sfx.exe) |
 | 2022 | 2 | [第 1 卷](https://dds.autodesk.com/NetSWDLD/2022/CIV3D/10D9CD4B-857C-31F4-9BDD-281EA33D53A7/SFX/Autodesk_Civil_3D_2022_English_Win_64bit_dlm_001_002.sfx.exe) · [第 2 卷](https://dds.autodesk.com/NetSWDLD/2022/CIV3D/10D9CD4B-857C-31F4-9BDD-281EA33D53A7/SFX/Autodesk_Civil_3D_2022_English_Win_64bit_dlm_002_002.sfx.exe) |
-| 2021 | 3 | [第 1 卷](https://dds.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_001_003.sfx.exe) · [第 2 卷](https://dds.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_002_003.sfx.exe) · [第 3 卷](https://dds.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_003_003.sfx.exe) |
+| 2021 | 3 | [第 1 卷](https://trial2.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_001_003.sfx.exe) · [第 2 卷](https://trial2.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_002_003.sfx.exe) · [第 3 卷](https://trial2.autodesk.com/NetSWDLD/2021/CIV3D/478CFBB4-5693-4B38-8E20-FF3C00F0A81B/SFX/Autodesk_Civil_3D_2021_English_Win_64bit_dlm_003_003.sfx.exe) |
 | 2020 | 2 | [第 1 卷](https://dds.autodesk.com/NetSWDLD/2020/CIV3D/05CC55D9-39BD-4E72-988B-D9303B20AB80/SFX/Autodesk_Civil_3D_2020_English_Win_64bit_dlm_001_002.sfx.exe) · [第 2 卷](https://dds.autodesk.com/NetSWDLD/2020/CIV3D/05CC55D9-39BD-4E72-988B-D9303B20AB80/SFX/Autodesk_Civil_3D_2020_English_Win_64bit_dlm_002_002.sfx.exe) |
 | 2019 | 2 | [第 1 卷](https://dds.autodesk.com/NetSWDLD/2019/CIV3D/D6AF6368-9138-431C-8E7B-74B43EC53FFB/SFX/Autodesk_Civil3D_2019_English_Win_64bit_dlm_001_002.sfx.exe) · [第 2 卷](https://dds.autodesk.com/NetSWDLD/2019/CIV3D/D6AF6368-9138-431C-8E7B-74B43EC53FFB/SFX/Autodesk_Civil3D_2019_English_Win_64bit_dlm_002_002.sfx.exe) |
 | 2018 | 3 | [第 1 卷](https://dds.autodesk.com/NET18SWDLD/2018/CIV3D/8AAF1207-A973-4C1C-B5CA-FBDD4376B770/SFX/AutoCAD_Civil3D_2018_English_Win_64bit_dlm_001_003.sfx.exe) · [第 2 卷](https://dds.autodesk.com/NET18SWDLD/2018/CIV3D/8AAF1207-A973-4C1C-B5CA-FBDD4376B770/SFX/AutoCAD_Civil3D_2018_English_Win_64bit_dlm_002_003.sfx.exe) · [第 3 卷](https://dds.autodesk.com/NET18SWDLD/2018/CIV3D/8AAF1207-A973-4C1C-B5CA-FBDD4376B770/SFX/AutoCAD_Civil3D_2018_English_Win_64bit_dlm_003_003.sfx.exe) |
