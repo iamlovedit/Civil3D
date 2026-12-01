@@ -40,6 +40,8 @@
 ### 补丁
 
 - **2027.1**: [C3D_2027_1_Update.exe](https://up1.autodesk.com/prd/2027/CIV3D/887521D8-20E6-3A7C-947B-C3D7670F7B2B/C3D_2027_1_Update.exe)
+
+> **安全更新：** 上面列出的 Civil 3D 2027.1 补丁不包含 [ADSK-SA-2026-0021](https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021) 的修复。请通过 Autodesk Access 或 [Autodesk Account 的「产品更新」](https://manage.autodesk.com/products/updates) 安装适用的 AutoCAD 2027.1.1 平台更新或更新版本。如果安装的是 2027.1.1，请在 Civil 3D 的「关于」窗口核对 `Built On X.155.0.0 AutoCAD 2027.1.1`（[官方发布说明](https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ReleaseNotes/files/AUTOCAD_2027_UPDATES.html)）。
 - 其他或更新的补丁请查 [Autodesk 产品更新](https://manage.autodesk.com/products/updates)。
 
 ### 国家/地区内容包（Country Kits）

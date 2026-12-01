@@ -40,6 +40,8 @@ English / Windows 64-bit, two parts (US English):
 ### Updates
 
 - **2027.1**: [C3D_2027_1_Update.exe](https://up1.autodesk.com/prd/2027/CIV3D/887521D8-20E6-3A7C-947B-C3D7670F7B2B/C3D_2027_1_Update.exe)
+
+> **Security update:** The Civil 3D 2027.1 patch listed above does not include the fixes for [ADSK-SA-2026-0021](https://www.autodesk.com/trust/security-advisories/adsk-sa-2026-0021). Use Autodesk Access or [Product Updates in Autodesk Account](https://manage.autodesk.com/products/updates) to install the applicable AutoCAD 2027.1.1 platform update or a later version. If you install 2027.1.1, check for `Built On X.155.0.0 AutoCAD 2027.1.1` in Civil 3D's About dialog ([official release notes](https://help.autodesk.com/cloudhelp/2027/ENU/AutoCAD-ReleaseNotes/files/AUTOCAD_2027_UPDATES.html)).
 - For other or newer updates, check [Autodesk Product Updates](https://manage.autodesk.com/products/updates).
 
 ### Country kits
